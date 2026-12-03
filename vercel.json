@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "astro",
-  "buildCommand": "npm run build:demo-finalizada",
+  "buildCommand": "npm run build",
   "installCommand": "npm install",
   "headers": [
     {
